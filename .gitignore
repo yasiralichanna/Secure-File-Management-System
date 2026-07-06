@@ -1,0 +1,6 @@
+filemanager.db
+uploads/*
+!uploads/.htaccess
+upload_debug.txt
+test_*.php
+test.txt
